@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="blue darken-2">
+        <div class="nav-wrapper container">
+            <a href="/" class="brand-logo">Mi Sitio</a>
+            <ul id="nav-mobile" class="right hide-on-med-and-down">
+                <li><a href="/" class="active">Inicio</a></li>
+                <li><a href="/about">Acerca de</a></li>
+                <li><a href="/contact">Contacto</a></li>
+                <li><a href="/admin">Admin</a></li>
+                <li><a href="/videojuegos">Videojuegos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <div class="container" style="margin-top: 50px;">
+        <div class="row">
+            <div class="col s12">
+                <div class="center-align">
+                    <i class="material-icons large blue-text">home</i>
+                    <h2 class="blue-text text-darken-2">Bienvenido a Mi Sitio Web</h2>
+                    <p class="flow-text grey-text text-darken-1">
+                        Explora nuestras diferentes secciones y funcionalidades
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards de navegación -->
+        <div class="row">
+            <div class="col s12 m6 l3">
+                <div class="card hoverable">
+                    <div class="card-content center-align">
+                        <i class="material-icons large blue-text">info</i>
+                        <span class="card-title">Acerca de</span>
+                        <p>Conoce más sobre nosotros</p>
+                    </div>
+                    <div class="card-action center-align">
+                        <a href="/about" class="btn blue waves-effect waves-light">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col s12 m6 l3">
+                <div class="card hoverable">
+                    <div class="card-content center-align">
+                        <i class="material-icons large green-text">contact_mail</i>
+                        <span class="card-title">Contacto</span>
+                        <p>Enviar y ver mensajes</p>
+                    </div>
+                    <div class="card-action center-align">
+                        <a href="/contact" class="btn green waves-effect waves-light">Contactar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col s12 m6 l3">
+                <div class="card hoverable">
+                    <div class="card-content center-align">
+                        <i class="material-icons large orange-text">dashboard</i>
+                        <span class="card-title">Admin</span>
+                        <p>Ver mensajes recibidos</p>
+                    </div>
+                    <div class="card-action center-align">
+                        <a href="/admin" class="btn orange waves-effect waves-light">Admin</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col s12 m6 l3">
+                <div class="card hoverable">
+                    <div class="card-content center-align">
+                        <i class="material-icons large purple-text">videogame_asset</i>
+                        <span class="card-title">Videojuegos</span>
+                        <p>Agregar y ver juegos</p>
+                    </div>
+                    <div class="card-action center-align">
+                        <a href="/videojuegos" class="btn purple waves-effect waves-light">Explorar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+</html>
